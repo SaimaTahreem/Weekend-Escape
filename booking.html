@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking Page</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif;
+            background:#faf7f2;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .booking-form{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+            width:350px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#00b894;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="booking-form">
+
+    <h2>Book Your Trip</h2>
+
+    <input type="text" placeholder="Full Name">
+
+    <input type="email" placeholder="Email">
+
+    <input type="tel" placeholder="Phone Number">
+
+    <input type="date">
+
+    <input type="number" placeholder="Number of Travelers">
+
+    <button onclick="paymentSuccess()">
+        Proceed to Payment
+    </button>
+
+</div>
+
+<script>
+function paymentSuccess(){
+    document.querySelector(".booking-form").innerHTML =
+    `
+    <h2>🎉 Booking Confirmed!</h2>
+    <p>Your trip has been booked successfully.</p>
+    <p>Booking ID: WE12345</p>
+    <p>Thank you for choosing Weekend Escape.</p>
+    `;
+}
+</script>
+
+</body>
+</html>

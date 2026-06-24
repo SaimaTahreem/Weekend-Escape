@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekend Escape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">🌍 Weekend Escape</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="overlay">
+
+            <h1>Find Your Perfect Weekend Escape</h1>
+
+            <p>
+                Discover Beaches, Mountains, Cafes,
+                Shopping Malls and Adventure Spots
+                for your next getaway.
+            </p>
+
+            <div class="glass-box">
+
+                <select id="traveler">
+                    <option value="">Travel With</option>
+                    <option value="couple">Couple</option>
+                    <option value="friends">Friends</option>
+                    <option value="solo">Solo</option>
+                    <option value="family">Family</option>
+                </select>
+
+                <select id="category">
+                    <option value="">Destination Type</option>
+                    <option value="beach">Beach</option>
+                    <option value="cafe">Cafe</option>
+                    <option value="mall">Mall</option>
+                    <option value="mountain">Mountain</option>
+                    <option value="adventure">Adventure</option>
+                    
+                </select>
+
+                <button onclick="findDestination()">
+                    Explore
+                </button>
+                <div id="result"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories" id="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🏖️ Beach</div>
+
+            <div class="category-card">⛰️ Mountain</div>
+
+            <div class="category-card">☕ Cafes</div>
+
+            <div class="category-card">🛍️ Shopping</div>
+
+            <div class="category-card">🎢 Adventure</div>
+
+            <div class="category-card">🏨 Resorts</div>
+
+        </div>
+
+    </section>
+
+    <!-- Recommendations -->
+
+    <section class="recommendations" id="destinations">
+
+    <h2>❤️ Couple Escapes</h2>
+
+    <div class="card-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+            <div class="card-content">
+                <h3>Goa</h3>
+                <p>Romantic beach getaway for couples.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+            <div class="card-content">
+                <h3>Coorg</h3>
+                <p>Peaceful hills and coffee estates.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+        <div class="destination-card">
+            <img src="images/Pondicherry.PNG" alt="Pondicherry">
+            <div class="card-content">
+                 <h3>Pondicherry</h3>
+                 <p>Beautiful beaches and romantic French streets.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Family Trips -->
+
+<section class="recommendations">
+
+    <h2>👨‍👩‍👧‍👦 Family Trips</h2>
+
+    <div class="card-container">
+
+        <div class="destination-card">
+            <img src="images/wonderla.PNG" alt="Wonderla">
+            <div class="card-content">
+                <h3>Wonderla</h3>
+                <p>Fun rides and water attractions.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/lulu mall.PNG" alt="lulu mall">
+            <div class="card-content">
+                <h3>Lulu Mall</h3>
+                <p>Shopping, food courts and entertainment.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/Hyderabad.PNG" alt="Hyderabad">
+            <div class="card-content">
+                <h3>Hyderabad</h3>
+                <p>Explore Charminar,shopping,streets and famous food spots with family.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- Friends Hangout -->
+
+<section class="recommendations" id="destinations">
+
+    <h2>🎉 Friends Hangout</h2>
+
+    <div class="card-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <div class="card-content">
+                <h3>Gokarna Beach</h3>
+                <p>Perfect weekend beach trip with friends.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/trekking.PNG" alt="trekking">
+            <div class="card-content">
+                <h3>Adventure Camp</h3>
+                <p>Trekking, camping and outdoor activities.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/Dandeli.PNG" alt="dandeli">
+            <div class="card-content">
+                <h3>Dandeli</h3>
+                <p>Experience trilling River Rafting,kayaking,zip-lining and camping adventures.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- Solo Trips -->
+
+<section class="recommendations">
+
+    <h2>🧳 Solo Trips</h2>
+
+    <div class="card-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b">
+            <div class="card-content">
+                <h3>Nandi Hills</h3>
+                <p>Perfect sunrise destination near Bengaluru.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0">
+            <div class="card-content">
+                <h3>Chikmagalur</h3>
+                <p>Quiet coffee plantations and scenic views.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/Corner House.PNG" alt="Corner House">
+            <div class="card-content">
+                <h3>Corner House</h3>
+                <p>Relax with desserts and coffee during a solo outing.</p>
+                <button onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+        </div>
+
+        
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+     <footer id="contact">
+        <p>Email: saima.tahreem020@gmail.com</p>
+        <p>Phone: 6364733739</p>
+        <p>© 2026 Weekend Escape | Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
